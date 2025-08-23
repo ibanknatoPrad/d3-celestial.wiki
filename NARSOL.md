@@ -12,3 +12,9 @@ https://gist.github.com/barionleg/018f218c5c8f7c668de30964ce4f3048
 
 
 https://sv.wikipedia.org/wiki/PKL-grupp 
+
+Betydelse: Fölkkortning för ”psykologisk/psykosocial katastrofledningsgrupp” Förekomst: Benämningen på lokala krisledningsgrupper inom landstinget
+
+
+
+A.g.Лов სიbარული (|)
